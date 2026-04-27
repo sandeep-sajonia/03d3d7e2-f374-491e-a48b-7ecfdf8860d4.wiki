@@ -14,36 +14,33 @@ This repository contains a .NET 10 solution that calculates the Longest Increasi
 ### Prerequisites
 
 Before running the application, ensure you have:
-
 .NET SDK 10.0
 Docker (optional, for container execution)
 Git
-1. Clone the Repository
+### 1. Clone the Repository
   git clone https://github.com/sandeep-sajonia/03d3d7e2-f374-491e-a48b-7ecfdf8860d4.git
   cd 03d3d7e2-f374-491e-a48b-7ecfdf8860d4
 
-2. Restore Dependencies
+### 2. Restore Dependencies
   dotnet restore
 
-3. Build the Solution
+### 3. Build the Solution
   dotnet build
 
-4. Run the Console Application
+### 4. Run the Console Application
   dotnet run --project src/LIS.App
   Example Input:
   Enter numbers (space-separated):
   1 5 9 2 3 4 5 6 9 1 2 3
   Example Output:
   Result: 2 3 4 5 6 9
-
   Type q to exit the application.
 
-5. Run Unit Tests
-  dotnet test
-
+### 5. Run Unit Tests
+   dotnet test
   This runs all xUnit tests in the solution.
 
-6. Code Coverage
+### 6. Code Coverage
 
   Run tests with coverage:
 
@@ -53,7 +50,7 @@ Git
   View report:
   Open: coverage-report/index.html
 
-7. Run with Docker
+### 7. Run with Docker
   Open the command terminal and navigate to the project directory, then execute the following commands:
   The project directory should contain the Dockerfile.
   For this solution, the Dockerfile is located at the root of the repository which is "03d3d7e2-f374-491e-a48b-7ecfdf8860d4".
@@ -70,7 +67,7 @@ Git
   Run Container
   $ docker run -it lis.app
 
-8. CI/CD with GitHub Actions
+### 8. CI/CD with GitHub Actions
 
   The repository includes automated pipeline:
 
@@ -86,7 +83,7 @@ Git
   Workflow file:
    .github/workflows/lis-build-test-deploy.yml
 
-9. Core Feature
+### 9. Core Feature
   Longest Increasing Subsequence
 
   The core algorithm is implemented in:
@@ -95,10 +92,12 @@ Git
 
   It calculates the longest increasing sequence from a space-separated string of integers.
 
-10. Example Usage (Code)
+### 10. Example Usage (Code)
    // Example usage in a console application
-    using LIS.Core;
-    var longestSubsequence = new LongestSubsequence(); 
-    var input = "1 5 9 2 3 4 5 6 9 1 2 3";
-    var result = longestSubsequence.GetLongestSubsequence(input);
-    Console.WriteLine(result);`	
+
+    >     using LIS.Core;
+    >     var longestSubsequence = new LongestSubsequence(); 
+    >     var input = "1 5 9 2 3 4 5 6 9 1 2 3";
+    >     var result = longestSubsequence.GetLongestSubsequence(input);
+    >     Console.WriteLine(result);	
+
