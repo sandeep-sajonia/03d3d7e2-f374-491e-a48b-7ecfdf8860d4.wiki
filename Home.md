@@ -1,10 +1,10 @@
-Welcome to the 03d3d7e2-f374-491e-a48b-7ecfdf8860d4 wiki!
+# Welcome to the Longest Increasing Subsequence (LIS) – .NET Solution wiki!
 
-# How To: Instructions for the Solution cloning and execution steps 
+## How To: Instructions for the Solution cloning and execution steps 
 
-## Longest Increasing Subsequence (LIS) – .NET Solution
+### Longest Increasing Subsequence (LIS) – .NET Solution
 
-This repository contains a .NET 8 solution that calculates the Longest Increasing Subsequence (LIS) from a space-separated list of numbers. It includes a console application, core library, unit tests, Docker support, and CI/CD with code coverage reporting.
+This repository contains a .NET 10 solution that calculates the Longest Increasing Subsequence (LIS) from a space-separated list of numbers. It includes a console application, core library, unit tests, Docker support, and CI/CD with code coverage reporting.
 
 ### ## Project Structure
 LIS-Repository/
@@ -23,7 +23,7 @@ LIS-Repository/
 
 Before running the application, ensure you have:
 
-.NET SDK 10.0+
+.NET SDK 10.0
 Docker (optional, for container execution)
 Git
 1. Clone the Repository
