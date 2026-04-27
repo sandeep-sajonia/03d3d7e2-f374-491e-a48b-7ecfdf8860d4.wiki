@@ -8,7 +8,7 @@ This repository contains a .NET 10 solution that calculates the Longest Increasi
 
 ### ## Project Structure
 
-<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/d276cec6-e6e6-4f0e-b58a-4323651e87f2" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/d276cec6-e6e6-4f0e-b58a-4323651e87f2" />
 
 
 ### Prerequisites
