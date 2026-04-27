@@ -104,12 +104,9 @@ Git
   It calculates the longest increasing sequence from a space-separated string of integers.
 
 10. Example Usage (Code)
-	
-	// Example usage in a console application
-	using LIS.Core;
-			
-	var longestSubsequence = new LongestSubsequence();
+   // Example usage in a console application
+    using LIS.Core;
+    var longestSubsequence = new LongestSubsequence(); 
     var input = "1 5 9 2 3 4 5 6 9 1 2 3";
-	var result = longestSubsequence.GetLongestSubsequence(input);
-
-	Console.WriteLine(result);
+    var result = longestSubsequence.GetLongestSubsequence(input);
+    Console.WriteLine(result);`	
